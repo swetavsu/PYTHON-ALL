@@ -1,0 +1,8 @@
+initially my weight is 1 
+now after giving it all the aprmaters it needs to understand that hwta should be the 
+actual weight, so by trial and error, we need to determine that.
+so, by constantly calculatuing the loss and trying to minimize the loss, we 
+come up witht the ideal weight, and once that is achived, we get the traine dmodel
+
+this all happens through partial derivatives, which clacualtes the equation 
+for a non linear relationship

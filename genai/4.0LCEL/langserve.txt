@@ -1,0 +1,2 @@
+when we use langserve, we make use of fastapi, makes it easy to work with chains
+uvicorn is also required for this

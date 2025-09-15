@@ -1,0 +1,18 @@
+sigmoid=1/1+e^-z 
+take an input value and convert o 0 or 1, 
+e=2.718
+
+step 1: y=mx+b and step 2: z=1/1+e^-y to calculate wheerh a neuron will be activated or not
+say value<=0.5 peosn will not buy the isnurance
+say value>=0.5 person will buy the isnurance
+
+lot of features, then like everything y=mx+b should be y2=m2x2
+
+neural network:
+A neural network is a computational model, inspired by the human brain, 
+designed to recognize patterns and relationships in data. It's a type of machine 
+learning model that uses interconnected nodes, or artificial neurons, 
+organized in layers to process information. 
+These networks learn from data by adjusting the connections between nodes, 
+enabling them to perform tasks like image recognition, 
+natural language processing, and decision-making

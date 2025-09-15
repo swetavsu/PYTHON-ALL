@@ -1,0 +1,24 @@
+one hot encoding and bag of wrods 
+say you have a sentence and we have to apply bag of wrds and also one hot encoding
+one hot encoding: 
+1.He is good boy
+2.She is a good girl
+3.the dog is on the table
+mow in one hot encoding, we need to first go and encode al the words in particular
+encoder, like take all the words and label the sentence in the form of a vector, 
+we take all the word in oe hot encoding and each word wil have its on matrix
+in bag of words, we take the most imoortan words and remove all teh stopwords and
+each sentence will habe a definite size matrix
+disadvantages of one hot encoding:
+semnatic meaning is not captured
+no definite size matrix
+out of vocabulary
+
+
+disadvnatges of bag of words: 
+semantic meaning is not captured
+out of voacubaury is wehn the test set words are not poresent in training set,
+it is declared as out of vocabulary 
+
+advantages of bag of words
+fixed size matrix 

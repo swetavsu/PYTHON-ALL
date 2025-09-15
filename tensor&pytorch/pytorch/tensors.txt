@@ -1,0 +1,7 @@
+tensor is a multi diensional array designed for mahematicxal and computational efficiency.
+
+tehy are notiung but data structures, they are used for higher dimesnianla array, 
+n-dimnesion
+
+
+Dimension-> direction span

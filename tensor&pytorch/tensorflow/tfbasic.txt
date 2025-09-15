@@ -1,0 +1,24 @@
+Tnesorflow is a open source machine learning platform. it is owned by google and 
+is one of the largest open source mchine learning libraries in the world. 
+
+we can use tensorflow for hte follwoing things:
+image classification
+data clustering
+regression
+reinforcent learninng
+natural language processing
+
+how it works:
+tensorflow has two main components:
+.graphs
+.sessions
+
+tensorflow works by buikding a grah of defined computations. Nothing is computed or stored
+in the graph. it is simply a way o defining the operations that have been written in 
+the computed
+
+a tensorflow session allows parts of the graph to be executed. it allocates memory 
+and resources and handles the execution of the operation and computations we've deinfed.
+
+in some instances we will need to run a session to be able to execute parts of the graph
+we've create earlier

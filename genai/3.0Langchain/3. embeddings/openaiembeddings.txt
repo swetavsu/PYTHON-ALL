@@ -1,0 +1,9 @@
+there ar various ways to cinvert chunks into data
+
+ollama embedding techniques - opensource
+
+huggingface embeddings-opensource 
+
+openai api key- paid version
+
+everyona has a different embedding technique

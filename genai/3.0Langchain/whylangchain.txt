@@ -1,0 +1,22 @@
+best ecosystem to build genrative ai application 
+
+openai and huggignface came up with the concept of LLM models
+if i am providing any inout, we get a repsonse. basic LLM
+
+langchain and hugging face:
+lancgain basically contains all the things requried to runa nd track the LLM
+liek deployment, montoriing, the whole steps to access rag AND ALL THAT 
+BUT the hugging face thign contrains all teh pretrained models, datasets, all that to
+use for vraious tasks, like audio to video, audio to text and LIM, 
+large image mmoidels all that
+
+witht he help og langchain, we are able to develop step by step how llm takes 
+information from RAG and use to have a conversation 
+
+data ingestion-> split-> embeddings-> store(vector)
+there is a size of how mucnd ata can you give once to a llm to consider it and
+learn fr tut '
+
+
+
+

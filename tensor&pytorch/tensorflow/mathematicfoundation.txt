@@ -1,0 +1,47 @@
+mathematical founfadtion:
+scalar: are mathematicla entities which have only magnitude(and no direction)
+volume, sped. desnity, enegy, mass
+velocity: an arrway of numbers, whi is either ocontinoius or discrete, is defined as vector 
+they have both magnitue and directiin
+force and velocity: 
+matrix: 
+matrix are well defined multi dimesnaional arrays, whoch are arranged in format of 
+rows and columns
+
+examples:
+11: scalar 
+row matrix 
+volumn matrix
+
+what is tensor?
+a trnsor is a multi dimnesional array or list, a mathemtaical object
+tensors are defined as multi dimesnaional array or list
+tensors are identiifued by the follwijg three paramters
+rank: number of dimensions of thet tensor
+ex: scalar, vector, matrix
+shape: numnber of rows and columns of tensor
+type: data tyoe assigned to tensor's element
+ex: integer, float, string, boolean
+
+scalar, arrays or vectors, which are one dimensionlal, or matrices, which are 
+two dimensaional but scalr can be more than three, four or five dimesnion
+
+why do we need tensors? 
+we need tensors because data will be of differernt types, three dimnesional
+so lots of daat with different shapes and formats, like images, differernt formay
+for text its different, thats why we need tensors. 
+
+
+WHAT IS TENSORFLOW?
+GRAPHICAL REPRESENTATION OF MATHEMATICAL OPERATION
+we use python code for this, like a computational graph.
+
+the code is written to buikd the graph, create sessions, and execute that graph.
+
+tensor- data, mathematical formua, we create graph, single or double dimesnion, we 
+do it by using tensorflow
+
+Develperd by google brain team. 
+
+
+

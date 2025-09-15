@@ -1,0 +1,18 @@
+problem statement
+churn modelling prediction
+like the whole datatset, when will the customer leave the blank, with the
+help of ANN
+how forward propogation, how backword propeogation happens \
+
+DATASET: CHURN Modelling prediction 
+https://www.kaggle.com/datasets/shrutimechlearn/churn-modelling 
+BASIC feature engineering-> transofrimg the data
+Create ANN: 11 independent features a sbasic input layer
+ALL USING KERAS and tesnnsorflow
+we will apply dropiut layer so that midel doesnt overfit
+
+We will also use streamlit to deploy it ans deploy it on cloud
+
+we cr
+
+

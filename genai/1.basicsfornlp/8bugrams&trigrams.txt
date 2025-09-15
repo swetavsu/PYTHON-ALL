@@ -1,0 +1,17 @@
+n-grams->  bigrams and trigrams
+                        vector->food not good
+s1-> the food is good-> 1 0 1
+s2-> the food is not good- 1 1 1 
+
+so there is not a lot of difference
+the next combiantion will be, not good. 
+[food not good  foodgood foodnot notgood]
+
+s1-> 1 0 1 1 0 0
+s2- 1 1 1 0 1 1
+
+sklearn -> n grams= (1,1)-> unigram-> 1 word vocabulary
+sklearn -> n grams= (1,2)-> bigram
+skearn-> n grams = (1,3)-> trigram
+sklearn-> 
+like the combination of different words and they can make some sense 
